@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">வலுவான பகுத்தறிவுடன் கூடிய AI சுருக்கங்கள்</string>
     <string name="purchase_premium_feature_1_desc">நீண்ட, சிக்கலான ஆவணங்களிலிருந்து ஆழமான பதில்கள்</string>
-    <string name="purchase_premium_feature_2_title">50ஜிபி ஃபால்கன் கிளவுட்</string>
+    <string name="purchase_premium_feature_2_title">5ஜிபி ஃபால்கன் கிளவுட்</string>
     <string name="purchase_premium_feature_2_desc">உங்கள் தனிப்பட்ட PDF நூலகம், ஒத்திசைக்கப்பட்ட மற்றும் பாதுகாப்பானது.</string>
     <string name="purchase_premium_feature_3_title">60க்கும் மேற்பட்ட PDF கருவிகளுக்கு வரம்புகள் இல்லை</string>
     <string name="purchase_premium_feature_3_desc">ஒவ்வொரு கருவியும், எப்போதும் கிடைக்கும்</string>

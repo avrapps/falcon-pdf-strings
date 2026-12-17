@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">ಬಲವಾದ ತಾರ್ಕಿಕತೆಯೊಂದಿಗೆ AI ಸಾರಾಂಶಗಳು</string>
     <string name="purchase_premium_feature_1_desc">ದೀರ್ಘ, ಸಂಕೀರ್ಣ ದಾಖಲೆಗಳಿಂದ ಆಳವಾದ ಉತ್ತರಗಳು</string>
-    <string name="purchase_premium_feature_2_title">50GB ಫಾಲ್ಕನ್ ಕ್ಲೌಡ್</string>
+    <string name="purchase_premium_feature_2_title">5GB ಫಾಲ್ಕನ್ ಕ್ಲೌಡ್</string>
     <string name="purchase_premium_feature_2_desc">ನಿಮ್ಮ ವೈಯಕ್ತಿಕ PDF ಲೈಬ್ರರಿ, ಸಿಂಕ್ ಮಾಡಲಾಗಿದೆ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿದೆ.</string>
     <string name="purchase_premium_feature_3_title">60+ PDF ಪರಿಕರಗಳಿಗೆ ಯಾವುದೇ ಮಿತಿಗಳಿಲ್ಲ</string>
     <string name="purchase_premium_feature_3_desc">ಪ್ರತಿಯೊಂದು ಉಪಕರಣ, ಯಾವಾಗಲೂ ಲಭ್ಯವಿದೆ</string>

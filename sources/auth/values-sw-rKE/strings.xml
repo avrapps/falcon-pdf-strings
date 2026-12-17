@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">Muhtasari wa AI wenye Hoja Nzuri Zaidi</string>
     <string name="purchase_premium_feature_1_desc">Majibu ya kina kutoka kwa hati ndefu na ngumu</string>
-    <string name="purchase_premium_feature_2_title">Wingu la Falcon la GB 50</string>
+    <string name="purchase_premium_feature_2_title">Wingu la Falcon la GB 5</string>
     <string name="purchase_premium_feature_2_desc">Maktaba yako ya kibinafsi ya PDF, iliyosawazishwa na salama</string>
     <string name="purchase_premium_feature_3_title">Hakuna Vikwazo kwenye Zana 60+ za PDF</string>
     <string name="purchase_premium_feature_3_desc">Kila zana, inapatikana kila wakati</string>

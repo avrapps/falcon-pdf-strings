@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">더욱 강력한 추론을 담은 AI 요약</string>
     <string name="purchase_premium_feature_1_desc">더 길고 복잡한 문서에서 더 심층적인 답변을 얻을 수 있습니다.</string>
-    <string name="purchase_premium_feature_2_title">50GB 팔콘 클라우드</string>
+    <string name="purchase_premium_feature_2_title">5GB 팔콘 클라우드</string>
     <string name="purchase_premium_feature_2_desc">동기화되고 안전한 개인 PDF 라이브러리</string>
     <string name="purchase_premium_feature_3_title">60개 이상의 PDF 도구에 제한 없이 사용 가능</string>
     <string name="purchase_premium_feature_3_desc">모든 도구는 항상 이용 가능합니다.</string>

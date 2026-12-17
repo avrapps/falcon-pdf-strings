@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">บทสรุป AI ที่ให้เหตุผลได้แข็งแกร่งยิ่งขึ้น</string>
     <string name="purchase_premium_feature_1_desc">คำตอบที่ลึกซึ้งยิ่งขึ้นจากเอกสารที่ยาวและซับซ้อน</string>
-    <string name="purchase_premium_feature_2_title">ฟอลคอนคลาวด์ 50GB</string>
+    <string name="purchase_premium_feature_2_title">ฟอลคอนคลาวด์ 5GB</string>
     <string name="purchase_premium_feature_2_desc">คลังไฟล์ PDF ส่วนตัวของคุณ ซิงค์ข้อมูลและปลอดภัย</string>
     <string name="purchase_premium_feature_3_title">ไม่มีข้อจำกัดในการใช้งานเครื่องมือ PDF กว่า 60 รายการ</string>
     <string name="purchase_premium_feature_3_desc">เครื่องมือทุกอย่าง พร้อมใช้งานเสมอ</string>

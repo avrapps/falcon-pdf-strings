@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">ملخصات الذكاء الاصطناعي بمنطق أقوى</string>
     <string name="purchase_premium_feature_1_desc">إجابات أعمق من وثائق أطول وأكثر تعقيدًا</string>
-    <string name="purchase_premium_feature_2_title">50 جيجابايت من سحابة فالكون</string>
+    <string name="purchase_premium_feature_2_title">5 جيجابايت من سحابة فالكون</string>
     <string name="purchase_premium_feature_2_desc">مكتبة ملفات PDF الشخصية الخاصة بك، متزامنة وآمنة</string>
     <string name="purchase_premium_feature_3_title">لا حدود لأكثر من 60 أداة PDF</string>
     <string name="purchase_premium_feature_3_desc">جميع الأدوات، متوفرة دائمًا</string>

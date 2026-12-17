@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">የ AI ማጠቃለያዎች በጠንካራ ምክንያት</string>
     <string name="purchase_premium_feature_1_desc">ከረጅምና ውስብስብ ሰነዶች ጥልቅ መልሶች</string>
-    <string name="purchase_premium_feature_2_title">50GB ፋልኮን ክላውድ</string>
+    <string name="purchase_premium_feature_2_title">5GB ፋልኮን ክላውድ</string>
     <string name="purchase_premium_feature_2_desc">የእርስዎ የግል የፒዲኤፍ ቤተ-መጽሐፍት፣ የተመሳሰለ እና ደህንነቱ የተጠበቀ</string>
     <string name="purchase_premium_feature_3_title">ከ60 በላይ በሆኑ የፒዲኤፍ መሳሪያዎች ላይ ምንም ገደብ የለም</string>
     <string name="purchase_premium_feature_3_desc">እያንዳንዱ መሳሪያ፣ ሁልጊዜም ይገኛል</string>

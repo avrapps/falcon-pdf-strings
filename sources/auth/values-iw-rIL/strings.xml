@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">סיכומי בינה מלאכותית עם נימוקים חזקים יותר</string>
     <string name="purchase_premium_feature_1_desc">תשובות מעמיקות יותר ממסמכים ארוכים ומורכבים</string>
-    <string name="purchase_premium_feature_2_title">50GB פלקון קלאוד</string>
+    <string name="purchase_premium_feature_2_title">5GB פלקון קלאוד</string>
     <string name="purchase_premium_feature_2_desc">ספריית ה-PDF האישית שלך, מסונכרנת ומאובטחת</string>
     <string name="purchase_premium_feature_3_title">אין מגבלות על 60+ כלי PDF</string>
     <string name="purchase_premium_feature_3_desc">כל כלי, תמיד זמין</string>

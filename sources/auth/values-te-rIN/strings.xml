@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">బలమైన తార్కికతతో కూడిన AI సారాంశాలు</string>
     <string name="purchase_premium_feature_1_desc">పొడవైన, సంక్లిష్టమైన పత్రాల నుండి లోతైన సమాధానాలు</string>
-    <string name="purchase_premium_feature_2_title">50GB ఫాల్కన్ క్లౌడ్</string>
+    <string name="purchase_premium_feature_2_title">5GB ఫాల్కన్ క్లౌడ్</string>
     <string name="purchase_premium_feature_2_desc">మీ వ్యక్తిగత PDF లైబ్రరీ, సమకాలీకరించబడినది మరియు సురక్షితమైనది</string>
     <string name="purchase_premium_feature_3_title">60కి పైగా PDF సాధనాలపై పరిమితులు లేవు</string>
     <string name="purchase_premium_feature_3_desc">ప్రతి సాధనం, ఎల్లప్పుడూ అందుబాటులో ఉంటుంది</string>

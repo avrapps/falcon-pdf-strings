@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">Izifinyezo ze-AI ezine-Stronger Accuracy</string>
     <string name="purchase_premium_feature_1_desc">Izimpendulo ezijulile ezivela kumadokhumenti amade nayinkimbinkimbi</string>
-    <string name="purchase_premium_feature_2_title">Ifu le-Falcon elingu-50GB</string>
+    <string name="purchase_premium_feature_2_title">Ifu le-Falcon elingu-5GB</string>
     <string name="purchase_premium_feature_2_desc">Umtapo wakho we-PDF, uvumelanisiwe futhi uvikelekile</string>
     <string name="purchase_premium_feature_3_title">Akukho mingcele kumathuluzi e-PDF angaphezu kuka-60</string>
     <string name="purchase_premium_feature_3_desc">Wonke amathuluzi, atholakala njalo</string>

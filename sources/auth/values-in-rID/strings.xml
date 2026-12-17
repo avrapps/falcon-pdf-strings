@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">Ringkasan AI dengan Penalaran yang Lebih Kuat</string>
     <string name="purchase_premium_feature_1_desc">Jawaban yang lebih mendalam dari dokumen yang lebih panjang dan kompleks.</string>
-    <string name="purchase_premium_feature_2_title">Falcon Cloud 50GB</string>
+    <string name="purchase_premium_feature_2_title">Falcon Cloud 5GB</string>
     <string name="purchase_premium_feature_2_desc">Pustaka PDF pribadi Anda, tersinkronisasi dan aman.</string>
     <string name="purchase_premium_feature_3_title">Tidak Ada Batasan pada 60+ Alat PDF</string>
     <string name="purchase_premium_feature_3_desc">Semua alat, selalu tersedia.</string>

@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">Résumés d\'IA avec un raisonnement plus robuste</string>
     <string name="purchase_premium_feature_1_desc">Des réponses plus approfondies tirées de documents plus longs et complexes</string>
-    <string name="purchase_premium_feature_2_title">Falcon Cloud 50 Go</string>
+    <string name="purchase_premium_feature_2_title">Falcon Cloud 5 Go</string>
     <string name="purchase_premium_feature_2_desc">Votre bibliothèque PDF personnelle, synchronisée et sécurisée</string>
     <string name="purchase_premium_feature_3_title">Accès illimité à plus de 60 outils PDF</string>
     <string name="purchase_premium_feature_3_desc">Chaque outil, toujours disponible</string>

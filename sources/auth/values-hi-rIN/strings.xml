@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">मजबूत तर्क क्षमता वाले एआई सारांश</string>
     <string name="purchase_premium_feature_1_desc">लंबे और जटिल दस्तावेजों से गहन उत्तर प्राप्त होते हैं</string>
-    <string name="purchase_premium_feature_2_title">50GB फाल्कन क्लाउड</string>
+    <string name="purchase_premium_feature_2_title">5GB फाल्कन क्लाउड</string>
     <string name="purchase_premium_feature_2_desc">आपकी निजी पीडीएफ लाइब्रेरी, सिंक्रनाइज़्ड और सुरक्षित</string>
     <string name="purchase_premium_feature_3_title">60+ पीडीएफ टूल्स पर कोई सीमा नहीं</string>
     <string name="purchase_premium_feature_3_desc">हर उपकरण, हमेशा उपलब्ध</string>

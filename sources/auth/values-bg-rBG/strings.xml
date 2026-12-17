@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">Обобщения с изкуствен интелект с по-силно разсъждение</string>
     <string name="purchase_premium_feature_1_desc">По-задълбочени отговори от по-дълги и сложни документи</string>
-    <string name="purchase_premium_feature_2_title">50GB Falcon Cloud</string>
+    <string name="purchase_premium_feature_2_title">5GB Falcon Cloud</string>
     <string name="purchase_premium_feature_2_desc">Вашата лична PDF библиотека, синхронизирана и защитена</string>
     <string name="purchase_premium_feature_3_title">Без ограничения за над 60 PDF инструмента</string>
     <string name="purchase_premium_feature_3_desc">Всеки инструмент, винаги на разположение</string>
