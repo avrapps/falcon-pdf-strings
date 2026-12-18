@@ -3,7 +3,7 @@
     <!-- PDF Tool Names -->
     <string name="tool_compress">Oblog</string>
     <string name="tool_merge">Spojiti</string>
-    <string name="tool_split">Split</string>
+    <string name="tool_split">Podijeli</string>
     <string name="tool_rotate">Rotirati</string>
     <string name="tool_delete_pages">Izbriši stranice</string>
     <string name="tool_reorder_pdf">Promjena redoslijeda PDF-a</string>
@@ -90,4 +90,28 @@
     <string name="update_password">Ažuriraj lozinku</string>
     <string name="remove_password">Ukloni lozinku</string>
     <string name="listen_to_pdf">Poslušajte PDF</string>
+    <string name="tool_pdf_to_excel">PDF u Excel</string>
+    <string name="tool_pdf_to_html">PDF u HTML</string>
+    <string name="tool_pdf_to_text">PDF u tekst</string>
+    <string name="tool_pdf_to_pdfa">PDF u PDF/A</string>
+    <string name="tool_excel_to_pdf">Excel u PDF</string>
+    <string name="tool_diagrams_to_pdf">Dijagram u PDF</string>
+    <string name="tool_md_to_pdf">Markdown u PDF</string>
+    <string name="tool_webpage_to_pdf">Web-stranica u PDF</string>
+    <string name="tool_ocr_pdf">OCR za PDF</string>
+    <string name="tool_translate_pdf">Prevedi PDF</string>
+    <string name="tool_pdf_to_excel_desc">Pretvori u XLSX</string>
+    <string name="tool_pdf_to_html_desc">Pretvori u web-stranicu</string>
+    <string name="tool_pdf_to_text_desc">Izdvoji obični tekst</string>
+    <string name="tool_pdf_to_pdfa_desc">Arhivski format</string>
+    <string name="tool_excel_to_pdf_desc">Izradi iz proračunske tablice</string>
+    <string name="tool_diagrams_to_pdf_desc">Izradi iz dijagrama</string>
+    <string name="tool_md_to_pdf_desc">Izradi iz Markdowna/teksta</string>
+    <string name="tool_webpage_to_pdf_desc">Spremi web-stranicu</string>
+    <string name="tool_ocr_pdf_desc">Omogući pretraživanje skenova</string>
+    <string name="tool_translate_pdf_desc">Prevedi tekst</string>
+    <string name="page_texture_strength">Jačina teksture</string>
+    <string name="page_textures">Teksture</string>
+    <string name="page_texture_download_failed">Preuzimanje teksture nije uspjelo. Provjerite vezu i pokušajte ponovno.</string>
+    <string name="page_texture_needs_upgrade">Nadogradite za korištenje ove teksture.</string>
 </resources>

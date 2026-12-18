@@ -34,8 +34,8 @@
     <string name="eg_1234571520">उदाहरण के लिए, 1-2, 3, 4-5, 7, 15-20</string>
     <string name="format_use_ranges_15_or_single">प्रारूप: श्रेणियों (1-5) या एकल पृष्ठों (7) का उपयोग करें, अल्पविरामों से अलग करके। केवल अंक, हाइफ़न और अल्पविराम ही अनुमत हैं।</string>
     <string name="split_preview">स्प्लिट पूर्वावलोकन</string>
-    <string name="pdf_files_will_be_created">%1$d PDF files will be created</string>
-    <string name="pdf_file_will_be_created">%1$d PDF file will be created</string>
+    <string name="pdf_files_will_be_created">%1$d पीडीएफ फ़ाइलें बनाई जाएँगी</string>
+    <string name="pdf_file_will_be_created">%1$d पीडीएफ फ़ाइल बनाई जाएगी</string>
     <string name="pdf_result_">पीडीएफ परिणाम %1$s</string>
     <string name="str__and__more">...और %1$d अधिक</string>
     <string name="splitting_pdf">पीडीएफ को विभाजित किया जा रहा है...</string>
@@ -69,7 +69,7 @@
     <string name="compressed_by_">द्वारा संपीड़ित </string>
     <string name="error_details">त्रुटि विवरण</string>
     <string name="view">देखना</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Finder में दिखाएँ</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%2$s पृष्ठों में से %1$s पृष्ठ चयनित हुए</string>
     <string name="showing_first_200_pages">पहले 200 पृष्ठ दिखाए जा रहे हैं</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">संपीड़न गुणवत्ता</string>
     <string name="dragelevation">ड्रैग एलिवेशन</string>
     <string name="tool_card_scale">टूल_कार्ड_स्केल</string>
+    <string name="result_rate_title">Falcon PDF पसंद आ रहा है?</string>
+    <string name="result_rate_subtitle">हमें रेटिंग देने के लिए किसी स्टार पर टैप करें</string>
+    <string name="result_rate_thanks">आपकी प्रतिक्रिया के लिए धन्यवाद!</string>
+    <string name="result_spread_title">हमें धन्यवाद कैसे दें? दूसरों को बताएँ!</string>
+    <string name="result_spread_subtitle">Falcon PDF को दोस्तों और सहकर्मियों के साथ शेयर करें।</string>
+    <string name="result_share_message">मैं अपने पीडीएफ देखने, संपादित करने और प्रबंधित करने के लिए Falcon PDF का उपयोग करता/करती हूँ। इसे मुफ़्त आज़माएँ:</string>
+    <string name="result_share_more">और</string>
+    <string name="images_to_collage">एक पेज पर रखें (कोलाज)</string>
 </resources>

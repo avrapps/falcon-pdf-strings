@@ -69,7 +69,7 @@
     <string name="compressed_by_">Saamgepers deur </string>
     <string name="error_details">Foutbesonderhede</string>
     <string name="view">Bekyk</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Wys in Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s van %2$s bladsye gekies</string>
     <string name="showing_first_200_pages">Wys eerste 200 bladsye</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Kompressiekwaliteit</string>
     <string name="dragelevation">sleepHoogte</string>
     <string name="tool_card_scale">gereedskap_kaart_skaal</string>
+    <string name="result_rate_title">Geniet jy Falcon PDF?</string>
+    <string name="result_rate_subtitle">Tik \'n ster om ons te gradeer</string>
+    <string name="result_rate_thanks">Dankie vir jou terugvoer!</string>
+    <string name="result_spread_title">Wil jy ons bedank? Vertel ander!</string>
+    <string name="result_spread_subtitle">Deel Falcon PDF met vriende en kollegas.</string>
+    <string name="result_share_message">Ek gebruik Falcon PDF om PDF\'s te bekyk, te wysig en te bestuur. Probeer dit gratis:</string>
+    <string name="result_share_more">Meer</string>
+    <string name="images_to_collage">Plaas op een bladsy (collage)</string>
 </resources>

@@ -12,7 +12,7 @@
     <string name="tool_pdf_to_word">PDF-ஐ Word-ஆக மாற்றுதல்</string>
     <string name="tool_pdf_to_ppt">PDF-ஐ PPT-ஆக மாற்றுதல்</string>
     <string name="tool_image_to_pdf">படத்தை PDF ஆக மாற்று</string>
-    <string name="tool_word_to_pdf">Word to PDF</string>
+    <string name="tool_word_to_pdf">Word இலிருந்து PDF</string>
     <string name="tool_ppt_to_pdf">PPT-ஐ PDF-ஆக மாற்றுதல்</string>
     <string name="tool_watermark_pdf">வாட்டர்மார்க் PDF</string>
     <string name="tool_digital_sign">டிஜிட்டல் அடையாளம்</string>
@@ -90,4 +90,28 @@
     <string name="update_password">கடவுச்சொல்லைப் புதுப்பிக்கவும்</string>
     <string name="remove_password">கடவுச்சொல்லை அகற்று</string>
     <string name="listen_to_pdf">PDF-ஐக் கேளுங்கள்</string>
+    <string name="tool_pdf_to_excel">PDF இலிருந்து Excel</string>
+    <string name="tool_pdf_to_html">PDF இலிருந்து HTML</string>
+    <string name="tool_pdf_to_text">PDF இலிருந்து உரை</string>
+    <string name="tool_pdf_to_pdfa">PDF இலிருந்து PDF/A</string>
+    <string name="tool_excel_to_pdf">Excel இலிருந்து PDF</string>
+    <string name="tool_diagrams_to_pdf">வரைபடத்திலிருந்து PDF</string>
+    <string name="tool_md_to_pdf">Markdown இலிருந்து PDF</string>
+    <string name="tool_webpage_to_pdf">வலைப்பக்கத்திலிருந்து PDF</string>
+    <string name="tool_ocr_pdf">PDF க்கான OCR</string>
+    <string name="tool_translate_pdf">PDF ஐ மொழிபெயர்</string>
+    <string name="tool_pdf_to_excel_desc">XLSX ஆக மாற்று</string>
+    <string name="tool_pdf_to_html_desc">வலைப்பக்கமாக மாற்று</string>
+    <string name="tool_pdf_to_text_desc">எளிய உரையைப் பிரித்தெடு</string>
+    <string name="tool_pdf_to_pdfa_desc">காப்பக வடிவம்</string>
+    <string name="tool_excel_to_pdf_desc">விரிதாளிலிருந்து உருவாக்கு</string>
+    <string name="tool_diagrams_to_pdf_desc">வரைபடத்திலிருந்து உருவாக்கு</string>
+    <string name="tool_md_to_pdf_desc">Markdown/உரையிலிருந்து உருவாக்கு</string>
+    <string name="tool_webpage_to_pdf_desc">வலைப்பக்கத்தைச் சேமி</string>
+    <string name="tool_ocr_pdf_desc">ஸ்கேன்களைத் தேடக்கூடியதாக மாற்று</string>
+    <string name="tool_translate_pdf_desc">உரையை மொழிபெயர்</string>
+    <string name="page_texture_strength">அமைப்பு அடர்த்தி</string>
+    <string name="page_textures">மேற்பரப்பு அமைப்புகள்</string>
+    <string name="page_texture_download_failed">மேற்பரப்பு அமைப்பைப் பதிவிறக்க முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</string>
+    <string name="page_texture_needs_upgrade">இந்த மேற்பரப்பு அமைப்பைப் பயன்படுத்த மேம்படுத்தவும்.</string>
 </resources>

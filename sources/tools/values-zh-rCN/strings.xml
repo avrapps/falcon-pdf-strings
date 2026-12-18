@@ -34,8 +34,8 @@
     <string name="eg_1234571520">例如：1-2、3、4-5、7、15-20</string>
     <string name="format_use_ranges_15_or_single">格式：使用范围（1-5）或单页（7），以逗号分隔。仅允许使用数字、连字符和逗号。</string>
     <string name="split_preview">分割预览</string>
-    <string name="pdf_files_will_be_created">%1$d PDF files will be created</string>
-    <string name="pdf_file_will_be_created">%1$d PDF file will be created</string>
+    <string name="pdf_files_will_be_created">将创建 %1$d 个 PDF 文件</string>
+    <string name="pdf_file_will_be_created">将创建 %1$d 个 PDF 文件</string>
     <string name="pdf_result_">PDF 结果 %1$s</string>
     <string name="str__and__more">……以及更多 %1$d</string>
     <string name="splitting_pdf">分割PDF文件...</string>
@@ -69,7 +69,7 @@
     <string name="compressed_by_">压缩 </string>
     <string name="error_details">错误详情</string>
     <string name="view">看法</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">在访达中显示</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">已选择 %1$s 共 %2$s 页</string>
     <string name="showing_first_200_pages">显示前 200 页</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">压缩质量</string>
     <string name="dragelevation">拖拽高度</string>
     <string name="tool_card_scale">工具卡比例</string>
+    <string name="result_rate_title">喜欢 Falcon PDF 吗？</string>
+    <string name="result_rate_subtitle">轻点星星为我们评分</string>
+    <string name="result_rate_thanks">感谢你的反馈！</string>
+    <string name="result_spread_title">想感谢我们？那就帮我们推荐给更多人吧！</string>
+    <string name="result_spread_subtitle">与朋友和同事分享 Falcon PDF。</string>
+    <string name="result_share_message">我用 Falcon PDF 查看、编辑和管理 PDF。免费试试：</string>
+    <string name="result_share_more">更多</string>
+    <string name="images_to_collage">拼到一页（拼贴）</string>
 </resources>

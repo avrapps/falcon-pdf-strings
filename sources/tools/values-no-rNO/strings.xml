@@ -69,7 +69,7 @@
     <string name="compressed_by_">Komprimert av </string>
     <string name="error_details">Feildetaljer</string>
     <string name="view">Utsikt</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Vis i Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s av %2$s sider valgt</string>
     <string name="showing_first_200_pages">Viser de første 200 sidene</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Kompresjonskvalitet</string>
     <string name="dragelevation">draHøyde</string>
     <string name="tool_card_scale">verktøykortskala</string>
+    <string name="result_rate_title">Liker du Falcon PDF?</string>
+    <string name="result_rate_subtitle">Trykk på en stjerne for å vurdere oss</string>
+    <string name="result_rate_thanks">Takk for tilbakemeldingen!</string>
+    <string name="result_spread_title">Vil du takke oss? Fortell det til andre!</string>
+    <string name="result_spread_subtitle">Del Falcon PDF med venner og kolleger.</string>
+    <string name="result_share_message">Jeg bruker Falcon PDF til å vise, redigere og administrere PDF-er. Prøv det gratis:</string>
+    <string name="result_share_more">Mer</string>
+    <string name="images_to_collage">Plasser på én side (collage)</string>
 </resources>

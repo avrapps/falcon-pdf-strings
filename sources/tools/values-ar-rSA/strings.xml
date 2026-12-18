@@ -34,7 +34,7 @@
     <string name="eg_1234571520">مثال: 1-2، 3، 4-5، 7، 15-20</string>
     <string name="format_use_ranges_15_or_single">التنسيق: استخدم نطاقات (1-5) أو صفحات مفردة (7)، مفصولة بفواصل. يُسمح فقط بالأرقام والواصلات والفواصل.</string>
     <string name="split_preview">معاينة مقسمة</string>
-    <string name="pdf_files_will_be_created">%1$d PDF files will be created</string>
+    <string name="pdf_files_will_be_created">سيتم إنشاء %1$d ملف PDF</string>
     <string name="pdf_file_will_be_created">سيتم إنشاء ملف PDF %1$d</string>
     <string name="pdf_result_">نتيجة ملف PDF %1$s</string>
     <string name="str__and__more">... والمزيد %1$d</string>
@@ -69,7 +69,7 @@
     <string name="compressed_by_">مضغوط بواسطة </string>
     <string name="error_details">تفاصيل الخطأ</string>
     <string name="view">منظر</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">إظهار في Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">تم تحديد %1$s من %2$s صفحة</string>
     <string name="showing_first_200_pages">عرض أول 200 صفحة</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">جودة الضغط</string>
     <string name="dragelevation">سحب الارتفاع</string>
     <string name="tool_card_scale">مقياس بطاقة الأدوات</string>
+    <string name="result_rate_title">هل يعجبك Falcon PDF؟</string>
+    <string name="result_rate_subtitle">انقر على نجمة لتقييمنا</string>
+    <string name="result_rate_thanks">شكرًا على ملاحظاتك!</string>
+    <string name="result_spread_title">كيف تشكرنا؟ انشر الخبر!</string>
+    <string name="result_spread_subtitle">شارك Falcon PDF مع أصدقائك وزملائك.</string>
+    <string name="result_share_message">أستخدم Falcon PDF لعرض ملفات PDF وتعديلها وإدارتها. جرّبه مجانًا:</string>
+    <string name="result_share_more">المزيد</string>
+    <string name="images_to_collage">وضعها في صفحة واحدة (كولاج)</string>
 </resources>

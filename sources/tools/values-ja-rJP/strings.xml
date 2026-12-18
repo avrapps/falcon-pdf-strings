@@ -69,7 +69,7 @@
     <string name="compressed_by_">圧縮 </string>
     <string name="error_details">エラーの詳細</string>
     <string name="view">ビュー</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Finder で表示</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s / %2$s ページが選択されました</string>
     <string name="showing_first_200_pages">最初の200ページを表示しています</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">圧縮品質</string>
     <string name="dragelevation">ドラッグエレベーション</string>
     <string name="tool_card_scale">ツールカードスケール</string>
+    <string name="result_rate_title">Falcon PDF を気に入っていただけましたか？</string>
+    <string name="result_rate_subtitle">星をタップして評価してください</string>
+    <string name="result_rate_thanks">フィードバックありがとうございます！</string>
+    <string name="result_spread_title">応援してくださる方は、ぜひ周りの方に紹介してください！</string>
+    <string name="result_spread_subtitle">Falcon PDF を友人や同僚に紹介しましょう。</string>
+    <string name="result_share_message">Falcon PDF で PDF の閲覧・編集・管理をしています。無料で試せます：</string>
+    <string name="result_share_more">その他</string>
+    <string name="images_to_collage">1 ページにまとめる（コラージュ）</string>
 </resources>

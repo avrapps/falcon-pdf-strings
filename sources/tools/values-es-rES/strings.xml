@@ -35,7 +35,7 @@
     <string name="format_use_ranges_15_or_single">Formato: Utilice rangos (1-5) o páginas individuales (7), separadas por comas. Solo se permiten dígitos, guiones y comas.</string>
     <string name="split_preview">Vista previa dividida</string>
     <string name="pdf_files_will_be_created">Se crearán archivos PDF %1$d</string>
-    <string name="pdf_file_will_be_created">%1$d PDF file will be created</string>
+    <string name="pdf_file_will_be_created">Se creará %1$d archivo PDF</string>
     <string name="pdf_result_">Resultado PDF %1$s</string>
     <string name="str__and__more">... y %1$d más</string>
     <string name="splitting_pdf">Dividir PDF...</string>
@@ -69,7 +69,7 @@
     <string name="compressed_by_">Comprimido por </string>
     <string name="error_details">Detalles del error</string>
     <string name="view">Vista</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Mostrar en el Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s de %2$s páginas seleccionadas</string>
     <string name="showing_first_200_pages">Mostrando las primeras 200 páginas</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Calidad de compresión</string>
     <string name="dragelevation">arrastrarElevación</string>
     <string name="tool_card_scale">escala de la tarjeta de herramientas</string>
+    <string name="result_rate_title">¿Te gusta Falcon PDF?</string>
+    <string name="result_rate_subtitle">Toca una estrella para valorarnos</string>
+    <string name="result_rate_thanks">¡Gracias por tu opinión!</string>
+    <string name="result_spread_title">¿Cómo puedes darnos las gracias? ¡Corre la voz!</string>
+    <string name="result_spread_subtitle">Comparte Falcon PDF con amigos y compañeros.</string>
+    <string name="result_share_message">Uso Falcon PDF para ver, editar y organizar mis PDF. Pruébalo gratis:</string>
+    <string name="result_share_more">Más</string>
+    <string name="images_to_collage">Poner en una página (collage)</string>
 </resources>

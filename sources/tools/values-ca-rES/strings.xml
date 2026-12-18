@@ -69,7 +69,7 @@
     <string name="compressed_by_">Comprimit per </string>
     <string name="error_details">Detalls de l\'error</string>
     <string name="view">Vista</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Mostra al Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s de %2$s pàgines seleccionades</string>
     <string name="showing_first_200_pages">Mostrant les primeres 200 pàgines</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Qualitat de compressió</string>
     <string name="dragelevation">arrossegarElevació</string>
     <string name="tool_card_scale">escala_targeta_eina</string>
+    <string name="result_rate_title">T\'agrada Falcon PDF?</string>
+    <string name="result_rate_subtitle">Toca una estrella per valorar-nos</string>
+    <string name="result_rate_thanks">Gràcies pels comentaris!</string>
+    <string name="result_spread_title">Vols donar-nos les gràcies? Fes-ho saber als altres!</string>
+    <string name="result_spread_subtitle">Comparteix Falcon PDF amb amics i companys.</string>
+    <string name="result_share_message">Faig servir Falcon PDF per veure, editar i gestionar PDF. Prova\'l gratis:</string>
+    <string name="result_share_more">Més</string>
+    <string name="images_to_collage">Posa-ho en una pàgina (collage)</string>
 </resources>

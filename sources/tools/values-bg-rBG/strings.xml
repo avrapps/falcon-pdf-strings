@@ -69,7 +69,7 @@
     <string name="compressed_by_">Компресирано от </string>
     <string name="error_details">Подробности за грешката</string>
     <string name="view">Преглед</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Показване във Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">Избрани са %1$s от %2$s страници</string>
     <string name="showing_first_200_pages">Показване на първите 200 страници</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Качество на компресията</string>
     <string name="dragelevation">плъзганеКота</string>
     <string name="tool_card_scale">мащаб_на_карта_с_инструменти</string>
+    <string name="result_rate_title">Харесвате ли Falcon PDF?</string>
+    <string name="result_rate_subtitle">Докоснете звезда, за да ни оцените</string>
+    <string name="result_rate_thanks">Благодарим за отзива!</string>
+    <string name="result_spread_title">Искате да ни благодарите? Разкажете на другите!</string>
+    <string name="result_spread_subtitle">Споделете Falcon PDF с приятели и колеги.</string>
+    <string name="result_share_message">Използвам Falcon PDF за преглед, редактиране и управление на PDF файлове. Опитайте безплатно:</string>
+    <string name="result_share_more">Още</string>
+    <string name="images_to_collage">Поставяне на една страница (колаж)</string>
 </resources>

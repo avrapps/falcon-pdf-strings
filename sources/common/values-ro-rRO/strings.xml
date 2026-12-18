@@ -62,7 +62,7 @@
     <!-- Color Picker -->
     <string name="color_picker_title">Alege o culoare</string>
     <string name="color_picker_presets">Presetări</string>
-    <string name="color_picker_recent">Recent</string>
+    <string name="color_picker_recent">Recente</string>
     <string name="color_picker_cancel">Anula</string>
     <string name="color_picker_ok">Bine</string>
     <string name="color_picker_hex_label">HEX</string>
@@ -90,4 +90,28 @@
     <string name="update_password">Actualizați parola</string>
     <string name="remove_password">Eliminați parola</string>
     <string name="listen_to_pdf">Ascultați PDF-ul</string>
+    <string name="tool_pdf_to_excel">PDF în Excel</string>
+    <string name="tool_pdf_to_html">PDF în HTML</string>
+    <string name="tool_pdf_to_text">PDF în text</string>
+    <string name="tool_pdf_to_pdfa">PDF în PDF/A</string>
+    <string name="tool_excel_to_pdf">Excel în PDF</string>
+    <string name="tool_diagrams_to_pdf">Diagramă în PDF</string>
+    <string name="tool_md_to_pdf">Markdown în PDF</string>
+    <string name="tool_webpage_to_pdf">Pagină web în PDF</string>
+    <string name="tool_ocr_pdf">OCR pentru PDF</string>
+    <string name="tool_translate_pdf">Traduce PDF</string>
+    <string name="tool_pdf_to_excel_desc">Convertește în XLSX</string>
+    <string name="tool_pdf_to_html_desc">Convertește în pagină web</string>
+    <string name="tool_pdf_to_text_desc">Extrage text simplu</string>
+    <string name="tool_pdf_to_pdfa_desc">Format de arhivare</string>
+    <string name="tool_excel_to_pdf_desc">Creează din foaie de calcul</string>
+    <string name="tool_diagrams_to_pdf_desc">Creează din diagramă</string>
+    <string name="tool_md_to_pdf_desc">Creează din Markdown/text</string>
+    <string name="tool_webpage_to_pdf_desc">Salvează pagina web</string>
+    <string name="tool_ocr_pdf_desc">Fă scanările căutabile</string>
+    <string name="tool_translate_pdf_desc">Traduce textul</string>
+    <string name="page_texture_strength">Intensitatea texturii</string>
+    <string name="page_textures">Texturi</string>
+    <string name="page_texture_download_failed">Textura nu s-a putut descărca. Verifică conexiunea și încearcă din nou.</string>
+    <string name="page_texture_needs_upgrade">Fă upgrade pentru a folosi această textură.</string>
 </resources>

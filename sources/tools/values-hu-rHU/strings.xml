@@ -69,7 +69,7 @@
     <string name="compressed_by_">Tömörítve </string>
     <string name="error_details">Hiba részletei</string>
     <string name="view">Kilátás</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Megjelenítés a Finderben</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s / %2$s oldal kiválasztva</string>
     <string name="showing_first_200_pages">Az első 200 oldal megjelenítése</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Tömörítési minőség</string>
     <string name="dragelevation">Magassághúzás</string>
     <string name="tool_card_scale">eszközkártya-méretezés</string>
+    <string name="result_rate_title">Tetszik a Falcon PDF?</string>
+    <string name="result_rate_subtitle">Koppintson egy csillagra az értékeléshez</string>
+    <string name="result_rate_thanks">Köszönjük a visszajelzést!</string>
+    <string name="result_spread_title">Szeretne megköszönni? Meséljen rólunk másoknak!</string>
+    <string name="result_spread_subtitle">Ossza meg a Falcon PDF-et barátaival és kollégáival.</string>
+    <string name="result_share_message">A Falcon PDF-et használom PDF-ek megtekintésére, szerkesztésére és kezelésére. Próbálja ki ingyen:</string>
+    <string name="result_share_more">Továbbiak</string>
+    <string name="images_to_collage">Elhelyezés egy oldalon (kollázs)</string>
 </resources>

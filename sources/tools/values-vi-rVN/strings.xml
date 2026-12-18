@@ -69,7 +69,7 @@
     <string name="compressed_by_">Được nén bởi </string>
     <string name="error_details">Chi tiết lỗi</string>
     <string name="view">Xem</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Hiện trong Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s trong số %2$s trang đã được chọn</string>
     <string name="showing_first_200_pages">Hiển thị 200 trang đầu tiên</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Chất lượng nén</string>
     <string name="dragelevation">lực cản độ cao</string>
     <string name="tool_card_scale">tỷ lệ thẻ công cụ</string>
+    <string name="result_rate_title">Bạn thích Falcon PDF chứ?</string>
+    <string name="result_rate_subtitle">Chạm vào ngôi sao để đánh giá</string>
+    <string name="result_rate_thanks">Cảm ơn phản hồi của bạn!</string>
+    <string name="result_spread_title">Muốn cảm ơn chúng tôi? Hãy giới thiệu cho mọi người!</string>
+    <string name="result_spread_subtitle">Chia sẻ Falcon PDF với bạn bè và đồng nghiệp.</string>
+    <string name="result_share_message">Tôi dùng Falcon PDF để xem, chỉnh sửa và quản lý PDF. Dùng thử miễn phí:</string>
+    <string name="result_share_more">Thêm</string>
+    <string name="images_to_collage">Ghép vào một trang (cắt ghép)</string>
 </resources>

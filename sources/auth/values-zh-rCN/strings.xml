@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">具备更强推理能力的AI摘要</string>
     <string name="purchase_premium_feature_1_desc">从篇幅更长、更复杂的文件中获取更深入的答案</string>
-    <string name="purchase_premium_feature_2_title">5GB Falcon Cloud</string>
+    <string name="purchase_premium_feature_2_title">5 GB Falcon 云</string>
     <string name="purchase_premium_feature_2_desc">您的个人 PDF 库，同步且安全</string>
     <string name="purchase_premium_feature_3_title">60多种PDF工具，使用无限制</string>
     <string name="purchase_premium_feature_3_desc">所有工具，随时可用</string>

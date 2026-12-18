@@ -13,7 +13,7 @@
     <string name="enter_the_range_of_pages_to_de">Voer het bereik van de te verwijderen pagina\'s in (1-%1$s)</string>
     <string name="from">Van</string>
     <string name="to">Naar</string>
-    <string name="select">Select</string>
+    <string name="select">Selecteren</string>
     <string name="please_go_back_and_select_a_pd">Ga terug en selecteer een PDF-bestand.</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/split/ui/SplitScreen.kt -->
     <string name="split_pdf">PDF splitsen</string>
@@ -69,7 +69,7 @@
     <string name="compressed_by_">Gecomprimeerd door </string>
     <string name="error_details">Foutdetails</string>
     <string name="view">Weergave</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Tonen in Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s van %2$s pagina\'s geselecteerd</string>
     <string name="showing_first_200_pages">De eerste 200 pagina\'s worden weergegeven.</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Compressiekwaliteit</string>
     <string name="dragelevation">sleephoogte</string>
     <string name="tool_card_scale">gereedschapskaart_schaal</string>
+    <string name="result_rate_title">Vind je Falcon PDF goed?</string>
+    <string name="result_rate_subtitle">Tik op een ster om ons te beoordelen</string>
+    <string name="result_rate_thanks">Bedankt voor je feedback!</string>
+    <string name="result_spread_title">Hoe kun je ons bedanken? Vertel het verder!</string>
+    <string name="result_spread_subtitle">Deel Falcon PDF met vrienden en collega\'s.</string>
+    <string name="result_share_message">Ik gebruik Falcon PDF om mijn pdf\'s te bekijken, bewerken en beheren. Probeer het gratis:</string>
+    <string name="result_share_more">Meer</string>
+    <string name="images_to_collage">Op één pagina zetten (collage)</string>
 </resources>

@@ -69,7 +69,7 @@
     <string name="compressed_by_">Þjappað af </string>
     <string name="error_details">Upplýsingar um villu</string>
     <string name="view">Skoða</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Sýna í Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s af %2$s síðum valdar</string>
     <string name="showing_first_200_pages">Sýni fyrstu 200 síðurnar</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Þjöppunargæði</string>
     <string name="dragelevation">dragaHækkun</string>
     <string name="tool_card_scale">verkfærakortsvog</string>
+    <string name="result_rate_title">Líkar þér Falcon PDF?</string>
+    <string name="result_rate_subtitle">Ýttu á stjörnu til að gefa okkur einkunn</string>
+    <string name="result_rate_thanks">Takk fyrir ábendinguna!</string>
+    <string name="result_spread_title">Viltu þakka okkur? Segðu öðrum frá!</string>
+    <string name="result_spread_subtitle">Deildu Falcon PDF með vinum og samstarfsfólki.</string>
+    <string name="result_share_message">Ég nota Falcon PDF til að skoða, breyta og hafa umsjón með PDF-skjölum. Prófaðu það ókeypis:</string>
+    <string name="result_share_more">Meira</string>
+    <string name="images_to_collage">Setja á eina síðu (klippimynd)</string>
 </resources>

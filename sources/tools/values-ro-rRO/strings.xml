@@ -34,7 +34,7 @@
     <string name="eg_1234571520">de exemplu, 1-2, 3, 4-5, 7, 15-20</string>
     <string name="format_use_ranges_15_or_single">Format: Folosiți intervale (1-5) sau pagini individuale (7), separate prin virgule. Sunt permise doar cifre, cratime și virgule.</string>
     <string name="split_preview">Previzualizare divizată</string>
-    <string name="pdf_files_will_be_created">%1$d PDF files will be created</string>
+    <string name="pdf_files_will_be_created">Vor fi create %1$d fișiere PDF</string>
     <string name="pdf_file_will_be_created">Fișierul %1$d PDF va fi creat</string>
     <string name="pdf_result_">Rezultat PDF %1$s</string>
     <string name="str__and__more">... și %1$d mai multe</string>
@@ -69,7 +69,7 @@
     <string name="compressed_by_">Comprimat de </string>
     <string name="error_details">Detalii eroare</string>
     <string name="view">Vedere</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Afișează în Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s din %2$s pagini selectate</string>
     <string name="showing_first_200_pages">Se afișează primele 200 de pagini</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Calitatea compresiei</string>
     <string name="dragelevation">dragElevation</string>
     <string name="tool_card_scale">scară_card_instrument</string>
+    <string name="result_rate_title">Îți place Falcon PDF?</string>
+    <string name="result_rate_subtitle">Atinge o stea pentru a ne evalua</string>
+    <string name="result_rate_thanks">Mulțumim pentru feedback!</string>
+    <string name="result_spread_title">Vrei să ne mulțumești? Spune și altora!</string>
+    <string name="result_spread_subtitle">Distribuie Falcon PDF prietenilor și colegilor.</string>
+    <string name="result_share_message">Folosesc Falcon PDF pentru a vizualiza, edita și gestiona PDF-uri. Încearcă-l gratuit:</string>
+    <string name="result_share_more">Mai multe</string>
+    <string name="images_to_collage">Plasează pe o pagină (colaj)</string>
 </resources>

@@ -3,7 +3,7 @@
     <!-- PDF Tool Names -->
     <string name="tool_compress">Komprimera</string>
     <string name="tool_merge">Slå ihop</string>
-    <string name="tool_split">Split</string>
+    <string name="tool_split">Dela upp</string>
     <string name="tool_rotate">Rotera</string>
     <string name="tool_delete_pages">Ta bort sidor</string>
     <string name="tool_reorder_pdf">Ändra ordning på PDF-filen</string>
@@ -90,4 +90,28 @@
     <string name="update_password">Uppdatera lösenord</string>
     <string name="remove_password">Ta bort lösenord</string>
     <string name="listen_to_pdf">Lyssna på PDF</string>
+    <string name="tool_pdf_to_excel">PDF till Excel</string>
+    <string name="tool_pdf_to_html">PDF till HTML</string>
+    <string name="tool_pdf_to_text">PDF till text</string>
+    <string name="tool_pdf_to_pdfa">PDF till PDF/A</string>
+    <string name="tool_excel_to_pdf">Excel till PDF</string>
+    <string name="tool_diagrams_to_pdf">Diagram till PDF</string>
+    <string name="tool_md_to_pdf">Markdown till PDF</string>
+    <string name="tool_webpage_to_pdf">Webbsida till PDF</string>
+    <string name="tool_ocr_pdf">OCR för PDF</string>
+    <string name="tool_translate_pdf">Översätt PDF</string>
+    <string name="tool_pdf_to_excel_desc">Konvertera till XLSX</string>
+    <string name="tool_pdf_to_html_desc">Konvertera till webbsida</string>
+    <string name="tool_pdf_to_text_desc">Extrahera ren text</string>
+    <string name="tool_pdf_to_pdfa_desc">Arkivformat</string>
+    <string name="tool_excel_to_pdf_desc">Skapa från kalkylblad</string>
+    <string name="tool_diagrams_to_pdf_desc">Skapa från diagram</string>
+    <string name="tool_md_to_pdf_desc">Skapa från Markdown/text</string>
+    <string name="tool_webpage_to_pdf_desc">Spara webbsida</string>
+    <string name="tool_ocr_pdf_desc">Gör skanningar sökbara</string>
+    <string name="tool_translate_pdf_desc">Översätt text</string>
+    <string name="page_texture_strength">Texturstyrka</string>
+    <string name="page_textures">Texturer</string>
+    <string name="page_texture_download_failed">Det gick inte att ladda ned texturen. Kontrollera anslutningen och försök igen.</string>
+    <string name="page_texture_needs_upgrade">Uppgradera för att använda den här texturen.</string>
 </resources>

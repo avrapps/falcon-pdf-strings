@@ -13,7 +13,7 @@
     <string name="purchase_loading">Wird geladen…</string>
     <!-- Purchase Screen - Plans -->
     <string name="purchase_free_plan">Kostenloser Plan</string>
-    <string name="purchase_pro_plan">Pro Edition</string>
+    <string name="purchase_pro_plan">Pro-Edition</string>
     <string name="purchase_pro_tagline">Einmal zahlen. Für immer besitzen.</string>
     <string name="purchase_premium_plan">Premium-Abonnement</string>
     <string name="purchase_premium_tagline">Alles aus Pro, plus KI &amp; Cloud</string>
@@ -33,7 +33,7 @@
     <string name="purchase_premium_feature_4_title">Volltextbearbeitung in PDFs</string>
     <string name="purchase_premium_feature_4_desc">Bearbeiten Sie Texte direkt wie in einem Textverarbeitungsprogramm.</string>
     <!-- Purchase Screen - Actions -->
-    <string name="purchase_buy_pro">Buy Pro</string>
+    <string name="purchase_buy_pro">Pro kaufen</string>
     <string name="purchase_sign_in_buy">Anmelden &amp; Kaufen</string>
     <string name="purchase_sign_in_subscribe">Anmelden &amp; Abonnieren</string>
     <string name="purchase_subscribe">Abonnieren</string>

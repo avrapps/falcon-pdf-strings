@@ -69,7 +69,7 @@
     <string name="compressed_by_">Стиснуто за допомогою </string>
     <string name="error_details">Деталі помилки</string>
     <string name="view">Переглянути</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Показати у Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">Вибрано %1$s з %2$s сторінок</string>
     <string name="showing_first_200_pages">Показано перші 200 сторінок</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Якість стиснення</string>
     <string name="dragelevation">перетягуванняПідйом</string>
     <string name="tool_card_scale">масштаб_картки_інструменту</string>
+    <string name="result_rate_title">Подобається Falcon PDF?</string>
+    <string name="result_rate_subtitle">Торкніться зірки, щоб оцінити нас</string>
+    <string name="result_rate_thanks">Дякуємо за відгук!</string>
+    <string name="result_spread_title">Як нам подякувати? Розкажіть іншим!</string>
+    <string name="result_spread_subtitle">Поділіться Falcon PDF з друзями та колегами.</string>
+    <string name="result_share_message">Я переглядаю, редагую та впорядковую PDF за допомогою Falcon PDF. Спробуйте безкоштовно:</string>
+    <string name="result_share_more">Більше</string>
+    <string name="images_to_collage">Розмістити на одній сторінці (колаж)</string>
 </resources>

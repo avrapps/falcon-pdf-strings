@@ -69,7 +69,7 @@
     <string name="compressed_by_">Imebanwa na </string>
     <string name="error_details">Maelezo ya Hitilafu</string>
     <string name="view">Tazama</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Onyesha kwenye Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s kati ya %2$s kurasa zilizochaguliwa</string>
     <string name="showing_first_200_pages">Inaonyesha kurasa 200 za kwanza</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Ubora wa kubana</string>
     <string name="dragelevation">Kuinua</string>
     <string name="tool_card_scale">kipimo_cha_kadi_ya_zana</string>
+    <string name="result_rate_title">Unafurahia Falcon PDF?</string>
+    <string name="result_rate_subtitle">Gusa nyota ili utukadirie</string>
+    <string name="result_rate_thanks">Asante kwa maoni yako!</string>
+    <string name="result_spread_title">Ungependa kutushukuru? Waambie wengine!</string>
+    <string name="result_spread_subtitle">Shiriki Falcon PDF na marafiki na wafanyakazi wenzako.</string>
+    <string name="result_share_message">Ninatumia Falcon PDF kutazama, kuhariri na kudhibiti PDF. Ijaribu bila malipo:</string>
+    <string name="result_share_more">Zaidi</string>
+    <string name="images_to_collage">Weka kwenye ukurasa mmoja (kolaji)</string>
 </resources>

@@ -69,7 +69,7 @@
     <string name="compressed_by_">ಸಂಕುಚಿತಗೊಳಿಸಲಾಗಿದೆ </string>
     <string name="error_details">ದೋಷ ವಿವರಗಳು</string>
     <string name="view">ವೀಕ್ಷಿಸಿ</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Finder ನಲ್ಲಿ ತೋರಿಸಿ</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s ರಲ್ಲಿ %2$s ಪುಟಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ</string>
     <string name="showing_first_200_pages">ಮೊದಲ 200 ಪುಟಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತಿದೆ</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">ಕಂಪ್ರೆಷನ್ ಗುಣಮಟ್ಟ</string>
     <string name="dragelevation">ಡ್ರ್ಯಾಗ್ ಎಲಿವೇಶನ್</string>
     <string name="tool_card_scale">ಟೂಲ್_ಕಾರ್ಡ್_ಸ್ಕೇಲ್</string>
+    <string name="result_rate_title">Falcon PDF ನಿಮಗೆ ಇಷ್ಟವಾಗುತ್ತಿದೆಯೇ?</string>
+    <string name="result_rate_subtitle">ನಮಗೆ ರೇಟಿಂಗ್ ನೀಡಲು ನಕ್ಷತ್ರವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="result_rate_thanks">ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆಗೆ ಧನ್ಯವಾದಗಳು!</string>
+    <string name="result_spread_title">ಧನ್ಯವಾದ ಹೇಳಲು ಬಯಸುವಿರಾ? ಇತರರಿಗೂ ತಿಳಿಸಿ!</string>
+    <string name="result_spread_subtitle">Falcon PDF ಅನ್ನು ಸ್ನೇಹಿತರು ಮತ್ತು ಸಹೋದ್ಯೋಗಿಗಳೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ.</string>
+    <string name="result_share_message">PDF ಗಳನ್ನು ನೋಡಲು, ಸಂಪಾದಿಸಲು ಮತ್ತು ನಿರ್ವಹಿಸಲು ನಾನು Falcon PDF ಬಳಸುತ್ತೇನೆ. ಉಚಿತವಾಗಿ ಪ್ರಯತ್ನಿಸಿ:</string>
+    <string name="result_share_more">ಇನ್ನಷ್ಟು</string>
+    <string name="images_to_collage">ಒಂದೇ ಪುಟದಲ್ಲಿ ಇರಿಸಿ (ಕೊಲಾಜ್)</string>
 </resources>

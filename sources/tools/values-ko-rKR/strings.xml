@@ -69,9 +69,9 @@
     <string name="compressed_by_">압축됨 </string>
     <string name="error_details">오류 세부 정보</string>
     <string name="view">보다</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Finder에서 보기</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
-    <string name="str__of__pages_selected">%1$s of %2$s pages selected</string>
+    <string name="str__of__pages_selected">%2$s페이지 중 %1$s페이지 선택됨</string>
     <string name="showing_first_200_pages">처음 200페이지를 표시합니다.</string>
     <string name="use_quick_selection_above_for_">200페이지를 초과하는 경우 위의 빠른 선택 기능을 사용하십시오.</string>
     <string name="loading">로딩 중...</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">압축 품질</string>
     <string name="dragelevation">드래그 고도</string>
     <string name="tool_card_scale">툴카드 스케일</string>
+    <string name="result_rate_title">Falcon PDF가 마음에 드시나요?</string>
+    <string name="result_rate_subtitle">별을 탭하여 평가해 주세요</string>
+    <string name="result_rate_thanks">의견을 보내 주셔서 감사합니다!</string>
+    <string name="result_spread_title">감사의 마음을 전하고 싶으신가요? 주변에 알려 주세요!</string>
+    <string name="result_spread_subtitle">친구와 동료에게 Falcon PDF를 공유하세요.</string>
+    <string name="result_share_message">저는 Falcon PDF로 PDF를 보고, 편집하고, 관리해요. 무료로 사용해 보세요:</string>
+    <string name="result_share_more">더보기</string>
+    <string name="images_to_collage">한 페이지에 모으기(콜라주)</string>
 </resources>

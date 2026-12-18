@@ -69,7 +69,7 @@
     <string name="compressed_by_">Dikompresi oleh </string>
     <string name="error_details">Detail Kesalahan</string>
     <string name="view">Melihat</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">Tampilkan di Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s dari %2$s halaman terpilih</string>
     <string name="showing_first_200_pages">Menampilkan 200 halaman pertama</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">Kualitas kompresi</string>
     <string name="dragelevation">seret elevasi</string>
     <string name="tool_card_scale">skala kartu alat</string>
+    <string name="result_rate_title">Suka Falcon PDF?</string>
+    <string name="result_rate_subtitle">Ketuk bintang untuk memberi nilai</string>
+    <string name="result_rate_thanks">Terima kasih atas masukan Anda!</string>
+    <string name="result_spread_title">Ingin berterima kasih? Ceritakan kepada orang lain!</string>
+    <string name="result_spread_subtitle">Bagikan Falcon PDF kepada teman dan rekan kerja.</string>
+    <string name="result_share_message">Saya memakai Falcon PDF untuk melihat, mengedit, dan mengelola PDF. Coba gratis:</string>
+    <string name="result_share_more">Lainnya</string>
+    <string name="images_to_collage">Gabungkan di satu halaman (kolase)</string>
 </resources>

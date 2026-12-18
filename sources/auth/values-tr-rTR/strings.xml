@@ -26,7 +26,7 @@
     <!-- Purchase Screen - Premium Features (legacy fallback — primary source is features.json) -->
     <string name="purchase_premium_feature_1_title">Daha Güçlü Akıl Yürütmeye Sahip Yapay Zeka Özetleri</string>
     <string name="purchase_premium_feature_1_desc">Daha uzun ve karmaşık belgelerden daha derinlemesine yanıtlar.</string>
-    <string name="purchase_premium_feature_2_title">5GB Falcon Cloud</string>
+    <string name="purchase_premium_feature_2_title">5 GB Falcon Bulut</string>
     <string name="purchase_premium_feature_2_desc">Kişisel PDF kütüphaneniz, senkronize edilmiş ve güvenli.</string>
     <string name="purchase_premium_feature_3_title">60\'tan fazla PDF aracında sınır yok.</string>
     <string name="purchase_premium_feature_3_desc">Her türlü araç, her zaman kullanıma hazır.</string>

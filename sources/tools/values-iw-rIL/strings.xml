@@ -69,7 +69,7 @@
     <string name="compressed_by_">דחוס על ידי </string>
     <string name="error_details">פרטי השגיאה</string>
     <string name="view">נוֹף</string>
-    <string name="show_in_finder">Show in Finder</string>
+    <string name="show_in_finder">הצגה ב-Finder</string>
     <!-- From: pdf-tools/src/commonMain/kotlin/com/avrapps/pdftools/ui/components/PageSelectionComponents.kt -->
     <string name="str__of__pages_selected">%1$s מתוך %2$s עמודים נבחרו</string>
     <string name="showing_first_200_pages">מציגים את 200 העמודים הראשונים</string>
@@ -206,4 +206,12 @@
     <string name="compression_quality">איכות דחיסה</string>
     <string name="dragelevation">גרירהגובה</string>
     <string name="tool_card_scale">קנה מידה_של_כרטיס_כלי</string>
+    <string name="result_rate_title">נהנים מ-Falcon PDF?</string>
+    <string name="result_rate_subtitle">מקישים על כוכב כדי לדרג אותנו</string>
+    <string name="result_rate_thanks">תודה על המשוב!</string>
+    <string name="result_spread_title">רוצים להגיד תודה? ספרו לאחרים!</string>
+    <string name="result_spread_subtitle">שיתוף Falcon PDF עם חברים ועמיתים.</string>
+    <string name="result_share_message">אני משתמש/ת ב-Falcon PDF כדי להציג, לערוך ולנהל קובצי PDF. אפשר לנסות בחינם:</string>
+    <string name="result_share_more">עוד</string>
+    <string name="images_to_collage">הצבה בעמוד אחד (קולאז׳)</string>
 </resources>
